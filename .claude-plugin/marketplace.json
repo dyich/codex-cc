@@ -1,0 +1,13 @@
+{
+  "name": "dyich-plugins",
+  "owner": {
+    "name": "dyich"
+  },
+  "plugins": [
+    {
+      "name": "codex-cc",
+      "source": "./plugin",
+      "description": "Use the local Codex CLI on Windows for a review, a question, or one delegated step."
+    }
+  ]
+}

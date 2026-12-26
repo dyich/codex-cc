@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "codex": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server.mjs",
+        "--host=antigravity"
+      ],
+      "timeoutSeconds": 14700,
+      "tools": {
+        "codex_run": {
+          "background": "off"
+        }
+      }
+    }
+  }
+}

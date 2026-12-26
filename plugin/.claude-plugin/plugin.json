@@ -1,0 +1,6 @@
+{
+  "name": "codex-cc",
+  "version": "1.0.0",
+  "description": "Use the local Codex CLI on Windows for a review, a question, or one delegated step.",
+  "license": "MIT"
+}
